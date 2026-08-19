@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#05070d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Blackout"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="stylesheet" href="./style.css"><title>Blackout</title></head><body><div class="app"><header class="top"><div><div class="brand">BLACKOUT</div><div class="sub">MEMORY DRIVING • V4.3 • OFFLINE</div></div><div class="stats"><div class="pill"><span>DIST</span><b id="score">0</b></div><div class="pill"><span>BEST</span><b id="best">0</b></div><div class="pill"><span>MULTI</span><b id="multi">×1.0</b></div><div class="pill"><span>COINS</span><b id="coins">0</b></div><div class="pill"><span>OFFLINE</span><b id="offlineState">Preparing…</b></div></div></header><section class="card game"><canvas id="game" width="720" height="1280"></canvas><div class="battery-wrap"><span>HEADLIGHTS</span><div class="battery"><div id="batteryFill" class="battery-fill"></div></div></div><div class="steer-hint">‹ STEER ›</div><button id="pauseBtn" class="small-btn pause">Ⅱ</button><button id="homeBtn" class="small-btn home">⌂</button><div id="startOverlay" class="overlay"><div class="panel"><h1>BLACKOUT</h1><p>Bottom 10% = steer. Touch/hold anywhere else = headlights.</p><button id="startBtn" class="primary">START DRIVE</button><button id="shopBtn" class="secondary">SHOP</button></div></div><div id="pauseOverlay" class="overlay hidden"><div class="panel"><h2>Paused</h2><button id="resumeBtn" class="primary">RESUME</button><button id="restartBtn" class="secondary">RESTART</button><button id="pauseShopBtn" class="secondary">SHOP</button></div></div>
+<div id="shopOverlay" class="overlay hidden">
+  <div class="panel shop-panel">
+    <div class="shop-head"><h2>GARAGE</h2><button id="shopClose" class="icon-btn">×</button></div>
+    <p class="shop-copy">Reach score targets to unlock cosmetics, then buy them with coins. Cosmetics do not affect handling or scoring.</p>
+    <h3>CARS</h3>
+    <div id="carShop" class="shop-grid"></div>
+    <h3>ROADS</h3>
+    <div id="roadShop" class="shop-grid"></div>
+  </div>
+</div>
+
+<div id="gameOver" class="overlay hidden"><div class="panel"><h2>CRASHED</h2><p id="finalText"></p><button id="againBtn" class="primary">DRIVE AGAIN</button></div></div></section><div id="message" class="message">Tap/hold above the steering strip for headlights.</div></div><script src="./app.js"></script></body></html>
